@@ -8,6 +8,11 @@ Documentação do projeto Tech Challenge SOAT — Fase 1.
 
 Repositório: [github.com/medanielsantos/fiap-soat](https://github.com/medanielsantos/fiap-soat)
 
+## Links principais
+
+- [Diagrama Event Storming (DrawIO)](https://github.com/medanielsantos/fiap-soat.wiki/raw/master/event-storming.drawio)
+- [Relatório de segurança e vulnerabilidades](Relatorio-de-Vulnerabilidades)
+
 ## DDD
 
 - [Event Storming](Event-Storming) — criação e aprovação da OS, acompanhamento e estoque.
@@ -30,5 +35,5 @@ Repositório: [github.com/medanielsantos/fiap-soat](https://github.com/medaniels
 - [Convenções da API](Convencoes-da-API)
 - [Problem Details](Problem-Details)
 - [Segurança](Seguranca)
-- [Relatório de vulnerabilidades](https://github.com/medanielsantos/fiap-soat/blob/master/docs/security/vulnerability-report.md)
+- [Relatório de vulnerabilidades](Relatorio-de-Vulnerabilidades)
 - [Estratégia de testes](Testes)

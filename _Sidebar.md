@@ -51,5 +51,5 @@
 
 - [OpenAPI](https://github.com/medanielsantos/fiap-soat.wiki/raw/master/openapi.yaml)
 - [Segurança](Seguranca)
-- [Relatório de vulnerabilidades](https://github.com/medanielsantos/fiap-soat/blob/master/docs/security/vulnerability-report.md)
+- [Relatório de vulnerabilidades](Relatorio-de-Vulnerabilidades)
 - [Testes](Testes)
