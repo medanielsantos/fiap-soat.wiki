@@ -5,6 +5,7 @@
 ## DDD
 
 - [Event Storming](Event-Storming)
+- [Diagrama editável DrawIO](https://github.com/medanielsantos/fiap-soat.wiki/raw/master/event-storming.drawio)
 - [Linguagem Ubíqua](Linguagem-Ubiqua)
 - [Modelo de domínio](Modelo-de-Dominio)
 - [Ciclo da OS](Ciclo-da-OS)
@@ -50,4 +51,5 @@
 
 - [OpenAPI](https://github.com/medanielsantos/fiap-soat.wiki/raw/master/openapi.yaml)
 - [Segurança](Seguranca)
+- [Relatório de vulnerabilidades](https://github.com/medanielsantos/fiap-soat/blob/master/docs/security/vulnerability-report.md)
 - [Testes](Testes)

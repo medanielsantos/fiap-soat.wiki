@@ -30,4 +30,5 @@ Repositório: [github.com/medanielsantos/fiap-soat](https://github.com/medaniels
 - [Convenções da API](Convencoes-da-API)
 - [Problem Details](Problem-Details)
 - [Segurança](Seguranca)
+- [Relatório de vulnerabilidades](https://github.com/medanielsantos/fiap-soat/blob/master/docs/security/vulnerability-report.md)
 - [Estratégia de testes](Testes)
